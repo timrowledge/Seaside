@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Seaside-Tests-Session' withTags: #()!
+SystemOrganization addCategory: #'Seaside-Tests-Session'!

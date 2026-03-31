@@ -1,0 +1,11 @@
+{
+	"class" : {
+		"delegateOn:" : " 3/31/2026 16:06:46",
+		"on:" : " 3/31/2026 16:06:46",
+		"on:codec:" : " 3/31/2026 16:06:46" },
+	"instance" : {
+		"includesUnsafeCharacter:" : " 3/31/2026 16:06:46",
+		"initializeOn:table:delegate:" : " 3/31/2026 16:06:46",
+		"nextPut:" : " 3/31/2026 16:06:46",
+		"nextPutAll:" : " 3/31/2026 16:06:46",
+		"nextPutAllFast:" : " 3/31/2026 16:06:46" } }

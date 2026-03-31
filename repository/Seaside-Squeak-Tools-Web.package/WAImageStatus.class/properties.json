@@ -1,11 +1,14 @@
 {
-	"commentStamp" : "pmm 11/5/2008 14:26",
-	"super" : "WAPharoStatusItem",
 	"category" : "Seaside-Squeak-Tools-Web",
-	"classinstvars" : [ ],
-	"pools" : [ ],
-	"classvars" : [ ],
-	"instvars" : [ ],
+	"classinstvars" : [
+		 ],
+	"classvars" : [
+		 ],
+	"commentStamp" : "pmm 11/5/2008 14:26",
+	"instvars" : [
+		 ],
 	"name" : "WAImageStatus",
-	"type" : "normal"
-}
+	"pools" : [
+		 ],
+	"super" : "WAPharoStatusItem",
+	"type" : "normal" }

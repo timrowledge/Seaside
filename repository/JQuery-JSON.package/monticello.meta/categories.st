@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'JQuery-JSON' withTags: #()!
+SystemOrganization addCategory: #'JQuery-JSON'!

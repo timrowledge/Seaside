@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Seaside-Tests-Pharo-Continuation' withTags: #()!
+SystemOrganization addCategory: #'Seaside-Tests-Pharo-Continuation'!

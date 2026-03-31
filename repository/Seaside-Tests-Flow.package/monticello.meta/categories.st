@@ -1,1 +1,2 @@
-self packageOrganizer ensurePackage: #'Seaside-Tests-Flow' withTags: #(#Functional #Unit)!
+SystemOrganization addCategory: #'Seaside-Tests-Flow-Functional'!
+SystemOrganization addCategory: #'Seaside-Tests-Flow-Unit'!

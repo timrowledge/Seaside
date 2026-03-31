@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Seaside-Tools-Core' withTags: #()!
+SystemOrganization addCategory: #'Seaside-Tools-Core'!

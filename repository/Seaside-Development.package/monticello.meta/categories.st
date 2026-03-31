@@ -1,1 +1,3 @@
-self packageOrganizer ensurePackage: #'Seaside-Development' withTags: #(#Core #Filter #Plugins)!
+SystemOrganization addCategory: #'Seaside-Development-Core'!
+SystemOrganization addCategory: #'Seaside-Development-Plugins'!
+SystemOrganization addCategory: #'Seaside-Development-Filter'!

@@ -1,1 +1,2 @@
-self packageOrganizer ensurePackage: #'Seaside-Tests-Canvas' withTags: #()!
+SystemOrganization addCategory: #'Seaside-Tests-Canvas-Brushes'!
+SystemOrganization addCategory: #'Seaside-Tests-Canvas-Base'!

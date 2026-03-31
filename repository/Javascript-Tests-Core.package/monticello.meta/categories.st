@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Javascript-Tests-Core' withTags: #()!
+SystemOrganization addCategory: #'Javascript-Tests-Core'!

@@ -1,1 +1,4 @@
-self packageOrganizer ensurePackage: #'Seaside-Component' withTags: #(#Base #Exceptions #Tasks #Visitors)!
+SystemOrganization addCategory: #'Seaside-Component-Base'!
+SystemOrganization addCategory: #'Seaside-Component-Tasks'!
+SystemOrganization addCategory: #'Seaside-Component-Visitors'!
+SystemOrganization addCategory: #'Seaside-Component-Exceptions'!

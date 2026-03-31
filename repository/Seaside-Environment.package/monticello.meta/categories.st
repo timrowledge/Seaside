@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Seaside-Environment' withTags: #()!
+SystemOrganization addCategory: #'Seaside-Environment'!

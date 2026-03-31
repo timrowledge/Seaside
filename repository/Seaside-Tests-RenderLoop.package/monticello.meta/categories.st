@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Seaside-Tests-RenderLoop' withTags: #()!
+SystemOrganization addCategory: #'Seaside-Tests-RenderLoop'!

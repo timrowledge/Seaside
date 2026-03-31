@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Seaside-Pharo-JSON-Core' withTags: #(#Base)!
+SystemOrganization addCategory: #'Seaside-Pharo-JSON-Core-Base'!

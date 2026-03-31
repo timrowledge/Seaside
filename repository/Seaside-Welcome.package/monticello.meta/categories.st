@@ -1,1 +1,2 @@
-self packageOrganizer ensurePackage: #'Seaside-Welcome' withTags: #(#Base #Examples)!
+SystemOrganization addCategory: #'Seaside-Welcome-Base'!
+SystemOrganization addCategory: #'Seaside-Welcome-Examples'!

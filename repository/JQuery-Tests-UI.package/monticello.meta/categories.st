@@ -1,1 +1,2 @@
-self packageOrganizer ensurePackage: #'JQuery-Tests-UI' withTags: #(#Functional #Unit)!
+SystemOrganization addCategory: #'JQuery-Tests-UI-Functional'!
+SystemOrganization addCategory: #'JQuery-Tests-UI-Unit'!

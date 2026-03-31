@@ -1,1 +1,2 @@
-self packageOrganizer ensurePackage: #'Seaside-Examples' withTags: #(#Misc #Sessions)!
+SystemOrganization addCategory: #'Seaside-Examples-Sessions'!
+SystemOrganization addCategory: #'Seaside-Examples-Misc'!

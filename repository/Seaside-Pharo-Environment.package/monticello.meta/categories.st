@@ -1,1 +1,1 @@
-self packageOrganizer ensurePackage: #'Seaside-Pharo-Environment' withTags: #()!
+SystemOrganization addCategory: #'Seaside-Pharo-Environment-Base'!

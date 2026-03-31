@@ -1,1 +1,2 @@
-self packageOrganizer ensurePackage: #'Seaside-Email' withTags: #('Configuration')!
+SystemOrganization addCategory: #'Seaside-Email-Configuration'!
+SystemOrganization addCategory: #'Seaside-Email-Base'!
